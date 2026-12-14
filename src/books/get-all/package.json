@@ -21,7 +21,7 @@
     "@types/uuid": "^10.0.0",
     "aws-sdk-client-mock": "^4.1.0",
     "chai": "^4.2.0",
-    "mocha": "^11.7.6",
+    "mocha": "^12.0.3",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.3",
     "uuid": "^11.1.0"
@@ -33,6 +33,7 @@
   },
   "overrides": {
     "diff": "^9.0.0",
-    "serialize-javascript": "^7.0.6"
+    "serialize-javascript": "^7.0.6",
+    "minimatch": "^11.0.10"
   }
 }
